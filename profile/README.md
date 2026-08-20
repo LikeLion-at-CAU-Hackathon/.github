@@ -1,6 +1,6 @@
 <table>
   <tr align="center">
-    <td>PM</td?
+    <td>PM</td>
     <td>DE</td>
     <td>BE</td>
     <td>BE</td>
