@@ -1,3 +1,25 @@
+# MCM TAP ATELIER
+
+> 한 번의 TAP에서 시작되는 새로운 고객 경험
+
+2026 멋쟁이사자처럼 14기 중앙 해커톤  
+**여자의 악마 팀**
+
+## 🔗 Repository
+
+- Frontend
+- Backend
+
+## 🛠 Tech Stack
+
+### Frontend
+React · Vite · JavaScript
+
+### Backend
+Django · Python
+
+## 👥 Team
+
 <table>
   <tr align="center">
     <td>PM</td>
